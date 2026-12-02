@@ -1,0 +1,17 @@
+# Virtual environment (jangan diunggah)
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Pengaturan editor
+.vscode/
+
+# Hasil cek sementara
+hasil.txt
+hasil_metrik.txt
+
+# Hapus tanda # di baris bawah kalau CSV TIDAK ingin diunggah
+# data/*.csv
